@@ -4,28 +4,30 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-  - {name: 🇸🇬 11月28日更新14, server: sync.systmservice.com, port: 31488, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 高速稳定上网, server: sync.systmservice.com, port: 56043, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 本地优先电信WIFI, server: sync.systmservice.com, port: 32270, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 千兆其它网络, server: sync.systmservice.com, port: 36668, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 不如一兆电信, server: sync.systmservice.com, port: 45921, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 移/联本地网络阻断, server: sync.systmservice.com, port: 56029, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 可靠后选优化线路, server: sync.systmservice.com, port: 28996, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 风雨同行诚信为本, server: sync.systmservice.com, port: 37101, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 感谢支持和厚爱, server: sync.systmservice.com, port: 19165, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 🇺🇸 14美国1, server: sync.systmservice.com, port: 25127, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 🇺🇸 14美国2, server: sync.systmservice.com, port: 19598, type: vmess, uuid: 600075bb-b7f7-4a24-aaf9-8213fa6ea19b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
-  - {name: 3高速稳定上网, server: api.systmservice.com, port: 46460, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 3本地选择电信WiFi, server: api.systmservice.com, port: 36690, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国1, server: api.systmservice.com, port: 35909, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国2, server: api.systmservice.com, port: 57027, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国3, server: api.systmservice.com, port: 45562, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国4, server: api.systmservice.com, port: 58783, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国5, server: api.systmservice.com, port: 19759, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国6, server: api.systmservice.com, port: 44339, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国7, server: api.systmservice.com, port: 15442, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国8, server: api.systmservice.com, port: 47418, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 3美国9, server: api.systmservice.com, port: 31073, type: vmess, uuid: dc317606-a398-4a28-9c4a-6ad87b9ee38b, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇸🇬 11月30日更新14, server: sync.systmservice.com, port: 53956, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 受墙冷空气zc影响, server: sync.systmservice.com, port: 49235, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 部分联通移动, server: sync.systmservice.com, port: 53369, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 本地网络阻断, server: sync.systmservice.com, port: 13687, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 选靠后优化线路, server: sync.systmservice.com, port: 15165, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 高速稳定上网, server: sync.systmservice.com, port: 51193, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 优先电信WIFI, server: sync.systmservice.com, port: 11267, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 千兆其它网络, server: sync.systmservice.com, port: 28779, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 不如一兆电信, server: sync.systmservice.com, port: 55235, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 风雨同行诚信为本, server: sync.systmservice.com, port: 12854, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 🇺🇸 14美国1, server: sync.systmservice.com, port: 25724, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 🇺🇸 14美国2, server: sync.systmservice.com, port: 31686, type: vmess, uuid: a3d71d35-2869-4044-a1e9-b353c3d25527, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 🇺🇸 3美国1, server: api.systmservice.com, port: 22680, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国2, server: api.systmservice.com, port: 19789, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国3, server: api.systmservice.com, port: 24740, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国4, server: api.systmservice.com, port: 37270, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国5, server: api.systmservice.com, port: 51074, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国6, server: api.systmservice.com, port: 16241, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国7, server: api.systmservice.com, port: 58892, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国8, server: api.systmservice.com, port: 21949, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国9, server: api.systmservice.com, port: 43067, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国10, server: api.systmservice.com, port: 18643, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国11, server: api.systmservice.com, port: 40434, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
+  - {name: 🇺🇸 美国12, server: api.systmservice.com, port: 35803, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
   - {name: 13移动优化1, server: mov1.systmservice.com, port: 443, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
   - {name: 移动优化2, server: mov2.systmservice.com, port: 8443, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
   - {name: 移动优化3, server: mov3.systmservice.com, port: 2053, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
@@ -63,6 +65,18 @@ proxies:
   - {name: 14win8, server: sync.systmservice.com, port: 28062, type: vmess, uuid: f0a3d204-83ed-4752-b30b-37fc5e3bf729, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
   - {name: 14win9, server: sync.systmservice.com, port: 41244, type: vmess, uuid: f0a3d204-83ed-4752-b30b-37fc5e3bf729, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
   - {name: 14win10, server: sync.systmservice.com, port: 25273, type: vmess, uuid: f0a3d204-83ed-4752-b30b-37fc5e3bf729, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: sync.systmservice.com}}}
+  - {name: 14TRO1, server: sync.systmservice.com, port: 57430, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO2, server: sync.systmservice.com, port: 50714, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO3, server: sync.systmservice.com, port: 31031, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO4, server: sync.systmservice.com, port: 14487, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO5, server: sync.systmservice.com, port: 22292, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO6, server: sync.systmservice.com, port: 54602, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO7, server: sync.systmservice.com, port: 27357, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO8, server: sync.systmservice.com, port: 47227, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO9, server: sync.systmservice.com, port: 36551, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO10, server: sync.systmservice.com, port: 16949, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO11, server: sync.systmservice.com, port: 39203, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
+  - {name: TRO12, server: sync.systmservice.com, port: 26044, type: trojan, password: f94um9lcv529u9yl, sni: sync.systmservice.com}
 proxy-groups:
   - name: Proxies
     type: select
@@ -72,28 +86,30 @@ proxy-groups:
       - JP
       - US
       - TW
-      - 🇸🇬 11月28日更新14
+      - 🇸🇬 11月30日更新14
+      - 受墙冷空气zc影响
+      - 部分联通移动
+      - 本地网络阻断
+      - 选靠后优化线路
       - 高速稳定上网
-      - 本地优先电信WIFI
+      - 优先电信WIFI
       - 千兆其它网络
       - 不如一兆电信
-      - 移/联本地网络阻断
-      - 可靠后选优化线路
       - 风雨同行诚信为本
-      - 感谢支持和厚爱
       - 🇺🇸 14美国1
       - 🇺🇸 14美国2
-      - 3高速稳定上网
-      - 3本地选择电信WiFi
       - 🇺🇸 3美国1
-      - 🇺🇸 3美国2
-      - 🇺🇸 3美国3
-      - 🇺🇸 3美国4
-      - 🇺🇸 3美国5
-      - 🇺🇸 3美国6
-      - 🇺🇸 3美国7
-      - 🇺🇸 3美国8
-      - 🇺🇸 3美国9
+      - 🇺🇸 美国2
+      - 🇺🇸 美国3
+      - 🇺🇸 美国4
+      - 🇺🇸 美国5
+      - 🇺🇸 美国6
+      - 🇺🇸 美国7
+      - 🇺🇸 美国8
+      - 🇺🇸 美国9
+      - 🇺🇸 美国10
+      - 🇺🇸 美国11
+      - 🇺🇸 美国12
       - 13移动优化1
       - 移动优化2
       - 移动优化3
@@ -131,6 +147,18 @@ proxy-groups:
       - 14win8
       - 14win9
       - 14win10
+      - 14TRO1
+      - TRO2
+      - TRO3
+      - TRO4
+      - TRO5
+      - TRO6
+      - TRO7
+      - TRO8
+      - TRO9
+      - TRO10
+      - TRO11
+      - TRO12
   - name: Apple
     type: select
     proxies:
@@ -175,7 +203,7 @@ proxy-groups:
   - name: SG
     type: select
     proxies:
-      - 🇸🇬 11月28日更新14
+      - 🇸🇬 11月30日更新14
   - name: TW
     type: select
     proxies:
@@ -183,21 +211,24 @@ proxy-groups:
   - name: JP
     type: select
     proxies:
-      - 🇸🇬 11月28日更新14
+      - 🇸🇬 11月30日更新14
   - name: US
     type: select
     proxies:
       - 🇺🇸 14美国1
       - 🇺🇸 14美国2
       - 🇺🇸 3美国1
-      - 🇺🇸 3美国2
-      - 🇺🇸 3美国3
-      - 🇺🇸 3美国4
-      - 🇺🇸 3美国5
-      - 🇺🇸 3美国6
-      - 🇺🇸 3美国7
-      - 🇺🇸 3美国8
-      - 🇺🇸 3美国9
+      - 🇺🇸 美国2
+      - 🇺🇸 美国3
+      - 🇺🇸 美国4
+      - 🇺🇸 美国5
+      - 🇺🇸 美国6
+      - 🇺🇸 美国7
+      - 🇺🇸 美国8
+      - 🇺🇸 美国9
+      - 🇺🇸 美国10
+      - 🇺🇸 美国11
+      - 🇺🇸 美国12
       - 🇺🇸 12美国1
       - 🇺🇸 12美国2
       - 🇺🇸 12美国3
