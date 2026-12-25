@@ -4,35 +4,30 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-  - {name: 4线路已全面升级1211, server: flux.systmservice.com, port: 18927, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 电信WIFI秒开8K, server: flux.systmservice.com, port: 16112, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 联通选联通专线, server: flux.systmservice.com, port: 38607, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: (移动网络QoS影响, server: flux.systmservice.com, port: 49254, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 高峰本地网路限流, server: flux.systmservice.com, port: 58205, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 适时选直连或中转), server: flux.systmservice.com, port: 15230, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 风雨前行诚信为本, server: flux.systmservice.com, port: 55628, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 严禁发表不当内容, server: flux.systmservice.com, port: 30570, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 不限发表/评论/转发, server: flux.systmservice.com, port: 50793, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 单独保存必要内容, server: flux.systmservice.com, port: 22611, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 及时清理聊天记录, server: flux.systmservice.com, port: 15459, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 4祝您生活愉快-, server: flux.systmservice.com, port: 54367, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
-  - {name: 🇺🇸 3美国1, server: api.systmservice.com, port: 22680, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国2, server: api.systmservice.com, port: 19789, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国3, server: api.systmservice.com, port: 24740, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国4, server: api.systmservice.com, port: 37270, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国5, server: api.systmservice.com, port: 51074, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国6, server: api.systmservice.com, port: 16241, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国7, server: api.systmservice.com, port: 58892, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国8, server: api.systmservice.com, port: 21949, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国9, server: api.systmservice.com, port: 43067, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国10, server: api.systmservice.com, port: 18643, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国11, server: api.systmservice.com, port: 40434, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 🇺🇸 美国12, server: api.systmservice.com, port: 35803, type: vmess, uuid: df74fec1-735a-40d0-b5b4-4d57cd7b602d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: api.systmservice.com}}}
-  - {name: 1线路1, server: go.systmservice.com, port: 33304, type: vmess, uuid: 61f6f40c-550d-4ef1-9b69-aaf43ffaeb96, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: go.systmservice.com}}}
-  - {name: 线路2, server: go.systmservice.com, port: 59138, type: vmess, uuid: 61f6f40c-550d-4ef1-9b69-aaf43ffaeb96, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: go.systmservice.com}}}
-  - {name: 线路3, server: go.systmservice.com, port: 34579, type: vmess, uuid: 61f6f40c-550d-4ef1-9b69-aaf43ffaeb96, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: go.systmservice.com}}}
-  - {name: 线路4, server: go.systmservice.com, port: 49739, type: vmess, uuid: 61f6f40c-550d-4ef1-9b69-aaf43ffaeb96, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: go.systmservice.com}}}
-  - {name: 线路5, server: go.systmservice.com, port: 32395, type: vmess, uuid: 61f6f40c-550d-4ef1-9b69-aaf43ffaeb96, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: go.systmservice.com}}}
+  - {name: 线路已全面升级1222, server: fux.systmservice.com, port: 18927, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 文字说明线路不可用, server: fux.systmservice.com, port: 16112, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 电信专线受攻击, server: fux.systmservice.com, port: 38607, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 暂且无法直接修复-, server: fux.systmservice.com, port: 49254, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 本地电信网络用户, server: fux.systmservice.com, port: 58205, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 联系客户更换订阅, server: fux.systmservice.com, port: 15230, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 电信网络联系客服, server: fux.systmservice.com, port: 30570, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 移动联通不受影响, server: fux.systmservice.com, port: 50793, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 移动联通不受影响 2, server: fux.systmservice.com, port: 22611, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 移动联通不受影响 3, server: fux.systmservice.com, port: 15459, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 移动联通不用联系, server: fux.systmservice.com, port: 54367, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 移动联通不用联系 2, server: fux.systmservice.com, port: 16112, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 联通选联通专线, server: fux.systmservice.com, port: 38607, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: (移动网络QoS影响, server: fux.systmservice.com, port: 49254, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 高峰本地网路限流, server: fux.systmservice.com, port: 58205, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 适时选直连或中转), server: fux.systmservice.com, port: 15230, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 风雨前行诚信为本, server: fux.systmservice.com, port: 55628, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 严禁发表不当内容, server: fux.systmservice.com, port: 30570, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 不限发表/评论/转发, server: fux.systmservice.com, port: 50793, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 单独保存必要内容, server: fux.systmservice.com, port: 22611, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 及时清理聊天记录, server: fux.systmservice.com, port: 15459, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 4祝您生活愉快-, server: fux.systmservice.com, port: 54367, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 以上线路不可用, server: fux.systmservice.com, port: 55628, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
+  - {name: 请选择下面👇线路👇, server: fux.systmservice.com, port: 18927, type: vmess, uuid: 8d767ad8-f9ad-491e-ad3f-cc8955247ec2, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: flux.systmservice.com}}}
   - {name: 13联通专线1, server: lin1.systmservice.com, port: 443, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
   - {name: 13联通专线2, server: lin2.systmservice.com, port: 8443, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
   - {name: 13联通专线3, server: lin3.systmservice.com, port: 2053, type: vmess, uuid: 4474f0ff-a87b-4ed7-b949-751081302a04, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: edge.systmservice.com}}}
@@ -57,23 +52,12 @@ proxies:
   - {name: 2移动直连10, server: mov10.systmservice.com, port: 2083, type: vmess, uuid: d4da23ca-2bc2-4f27-99e9-754b0de7621d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: tw.systmservice.com}}}
   - {name: 2移动直连11, server: mov11.systmservice.com, port: 8443, type: vmess, uuid: d4da23ca-2bc2-4f27-99e9-754b0de7621d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: tw.systmservice.com}}}
   - {name: 2移动直连12, server: mov12.systmservice.com, port: 443, type: vmess, uuid: d4da23ca-2bc2-4f27-99e9-754b0de7621d, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: tw.systmservice.com}}}
-  - {name: B移动优化16, server: fvi.systmservice.com, port: 35406, type: vmess, uuid: bfb1e6dd-f2cf-48a2-9cdb-2674e496b8bf, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: fvi.systmservice.com}}}
   - {name: 11移动中转1, server: dix1.systmservice.com, port: 443, type: vmess, uuid: 1414a5ac-d956-4c3f-ac9b-833fcabdd96f, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: hub.systmservice.com}}}
   - {name: 11移动中转2, server: dix2.systmservice.com, port: 8443, type: vmess, uuid: 1414a5ac-d956-4c3f-ac9b-833fcabdd96f, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: hub.systmservice.com}}}
   - {name: 12移动中转3, server: dix3.systmservice.com, port: 443, type: vmess, uuid: be48d66b-0f46-4c05-be8b-2dfd7c7be0a7, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: core.systmservice.com}}}
   - {name: 12移动中转4, server: dix4.systmservice.com, port: 8443, type: vmess, uuid: be48d66b-0f46-4c05-be8b-2dfd7c7be0a7, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: core.systmservice.com}}}
   - {name: 12移动中转5, server: dix5.systmservice.com, port: 2053, type: vmess, uuid: be48d66b-0f46-4c05-be8b-2dfd7c7be0a7, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: core.systmservice.com}}}
   - {name: 12移动中转6, server: dix6.systmservice.com, port: 2083, type: vmess, uuid: be48d66b-0f46-4c05-be8b-2dfd7c7be0a7, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: core.systmservice.com}}}
-  - {name: 3TRO1, server: api.systmservice.com, port: 46742, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO2, server: api.systmservice.com, port: 29060, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO3, server: api.systmservice.com, port: 20996, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO4, server: api.systmservice.com, port: 26478, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO5, server: api.systmservice.com, port: 37372, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO6, server: api.systmservice.com, port: 56330, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO7, server: api.systmservice.com, port: 23541, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO8, server: api.systmservice.com, port: 54613, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO9, server: api.systmservice.com, port: 44887, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
-  - {name: TRO10, server: api.systmservice.com, port: 18461, type: trojan, password: 1lif8xkgal1yv0p2, sni: api.systmservice.com}
 proxy-groups:
   - name: Proxies
     type: select
@@ -83,8 +67,18 @@ proxy-groups:
       - JP
       - US
       - TW
-      - 4线路已全面升级1211
-      - 电信WIFI秒开8K
+      - 线路已全面升级1222
+      - 文字说明线路不可用
+      - 电信专线受攻击
+      - 暂且无法直接修复-
+      - 本地电信网络用户
+      - 联系客户更换订阅
+      - 电信网络联系客服
+      - 移动联通不受影响
+      - 移动联通不受影响 2
+      - 移动联通不受影响 3
+      - 移动联通不用联系
+      - 移动联通不用联系 2
       - 联通选联通专线
       - (移动网络QoS影响
       - 高峰本地网路限流
@@ -95,23 +89,8 @@ proxy-groups:
       - 单独保存必要内容
       - 及时清理聊天记录
       - 4祝您生活愉快-
-      - 🇺🇸 3美国1
-      - 🇺🇸 美国2
-      - 🇺🇸 美国3
-      - 🇺🇸 美国4
-      - 🇺🇸 美国5
-      - 🇺🇸 美国6
-      - 🇺🇸 美国7
-      - 🇺🇸 美国8
-      - 🇺🇸 美国9
-      - 🇺🇸 美国10
-      - 🇺🇸 美国11
-      - 🇺🇸 美国12
-      - 1线路1
-      - 线路2
-      - 线路3
-      - 线路4
-      - 线路5
+      - 以上线路不可用
+      - 请选择下面👇线路👇
       - 13联通专线1
       - 13联通专线2
       - 13联通专线3
@@ -136,23 +115,12 @@ proxy-groups:
       - 2移动直连10
       - 2移动直连11
       - 2移动直连12
-      - B移动优化16
       - 11移动中转1
       - 11移动中转2
       - 12移动中转3
       - 12移动中转4
       - 12移动中转5
       - 12移动中转6
-      - 3TRO1
-      - TRO2
-      - TRO3
-      - TRO4
-      - TRO5
-      - TRO6
-      - TRO7
-      - TRO8
-      - TRO9
-      - TRO10
   - name: Apple
     type: select
     proxies:
@@ -209,18 +177,7 @@ proxy-groups:
   - name: US
     type: select
     proxies:
-      - 🇺🇸 3美国1
-      - 🇺🇸 美国2
-      - 🇺🇸 美国3
-      - 🇺🇸 美国4
-      - 🇺🇸 美国5
-      - 🇺🇸 美国6
-      - 🇺🇸 美国7
-      - 🇺🇸 美国8
-      - 🇺🇸 美国9
-      - 🇺🇸 美国10
-      - 🇺🇸 美国11
-      - 🇺🇸 美国12
+      - DIRECT
 rules:
   - DOMAIN-SUFFIX,17gouwuba.com,REJECT
   - DOMAIN-SUFFIX,186078.com,REJECT
